@@ -17,16 +17,10 @@ class Spring{
         this.a1.addForce(springForce);
         springForce.mult(-1);
         this.a2.addForce(springForce);
-
-        this.a1.update();
-        this.a2.update();
     }
     display(){
         stroke(this.color);
         strokeWeight(1);
         line(this.a1.pos.x,this.a1.pos.y,this.a2.pos.x,this.a2.pos.y);
-
-        this.a1.display()
-        this.a2.display()
     }
 }
