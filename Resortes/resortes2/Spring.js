@@ -13,7 +13,8 @@ class Spring{
         let displacement = len - this.restLen;
         springForce.mult(-this.k*displacement);
         springForce.div(2);
-
+        let r = map(springForce.mag(), 0, 3, 0, 255);
+        this.color = color(r,0,255-r)
         this.a1.addForce(springForce);
         springForce.mult(-1);
         this.a2.addForce(springForce);
